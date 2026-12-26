@@ -2,7 +2,7 @@
 
 University of Essex, Department of Economics.
 
-This repository holds the lecture slides, computer labs, term paper and past exam papers. Announcements, tutorials, deadlines and submission links are on Moodle.
+This repository holds the lecture slides, computer labs, problem sets, term paper and past exam papers. Announcements, tutorials, deadlines and submission links are on Moodle.
 
 Lecturer: Aseem Patel, [aseem.patel@essex.ac.uk](mailto:aseem.patel@essex.ac.uk)
 
@@ -34,6 +34,13 @@ Google Colab runs the notebooks in your browser, with nothing to install. Save a
 
 The [data](labs/data) are US series from [FRED](https://fred.stlouisfed.org), Federal Reserve Bank of St. Louis, downloaded in December 2026.
 
+## Problem sets
+
+| Problem set | Topic | Lectures | Questions |
+| --- | --- | --- | --- |
+| 1 | Optimal Monetary Policy | 7 | [Problem set](problem-sets/EC901_Problem_Set_1.pdf) |
+| 2 | The Zero Lower Bound | 8 | [Problem set](problem-sets/EC901_Problem_Set_2.pdf) |
+
 ## Term paper
 
 | Year | Topic | Files |
@@ -53,8 +60,8 @@ These are the papers of the last four years. The format and the permitted materi
 
 ## Acknowledgements
 
-I thank [Alex Clymo](https://alexclymo.com/), whose EC901 material these slides and labs build on. All errors are my own.
+I thank [Alex Clymo](https://alexclymo.com/), whose EC901 material these slides, labs and problem sets build on. All errors are my own.
 
 ## Licence
 
-Slides, lab sheets and notebooks: [CC BY-NC-SA 4.0](LICENSE). Figures, data and quotations from other sources, the term paper and the exam papers are not covered by this licence.
+Slides, lab sheets, notebooks and problem sets: [CC BY-NC-SA 4.0](LICENSE). Figures, data and quotations from other sources, the term paper and the exam papers are not covered by this licence.
