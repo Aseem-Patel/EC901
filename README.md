@@ -22,7 +22,7 @@ Lecturer: Aseem Patel, [aseem.patel@essex.ac.uk](mailto:aseem.patel@essex.ac.uk)
 
 ## Past exams
 
-The format, the permitted materials and the topics covered have changed over the years, so the most recent papers are the best guide.
+These are the papers of the last four years. The format and the permitted materials have changed over time, so the most recent paper is the best guide.
 
 | Year | Paper |
 | --- | --- |
@@ -30,13 +30,6 @@ The format, the permitted materials and the topics covered have changed over the
 | 2025 | [Exam](past-exams/EC901_Exam_2025.pdf) |
 | 2024 | [Exam](past-exams/EC901_Exam_2024.pdf) |
 | 2023 | [Exam](past-exams/EC901_Exam_2023.pdf) |
-| 2022 | [Exam](past-exams/EC901_Exam_2022.pdf) |
-| 2021 | [Exam](past-exams/EC901_Exam_2021.pdf) |
-| 2020 | [Exam](past-exams/EC901_Exam_2020.pdf) |
-| 2019 | [Exam](past-exams/EC901_Exam_2019.pdf) |
-| 2018 | [Exam](past-exams/EC901_Exam_2018.pdf) |
-| 2016 | [Exam](past-exams/EC901_Exam_2016.pdf) |
-| 2015 | [Exam](past-exams/EC901_Exam_2015.pdf) |
 
 ## Acknowledgements
 
