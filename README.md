@@ -43,9 +43,9 @@ The [data](labs/data) are US series from [FRED](https://fred.stlouisfed.org), Fe
 
 ## Term paper
 
-| Year | Topic | Files |
-| --- | --- | --- |
-| 2026/27 | Monetary Policy and the Inflation of 2021 to 2023 | [Term paper](term-paper/EC901_Term_Paper_2026-27.pdf) · [Notebook](term-paper/EC901_Term_Paper_2026-27.ipynb) · [Open in Colab](https://colab.research.google.com/github/Aseem-Patel/EC901/blob/main/term-paper/EC901_Term_Paper_2026-27.ipynb) |
+| Topic | Files |
+| --- | --- |
+| Monetary Policy and the Inflation of 2021 to 2023 | [Term paper](term-paper/EC901_Term_Paper.pdf) · [Notebook](term-paper/EC901_Term_Paper.ipynb) · [Open in Colab](https://colab.research.google.com/github/Aseem-Patel/EC901/blob/main/term-paper/EC901_Term_Paper.ipynb) |
 
 ## Past exams
 
